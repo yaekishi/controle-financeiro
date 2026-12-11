@@ -1,4 +1,4 @@
-const CACHE = "controle-financeiro-v4";
+const CACHE = "controle-financeiro-v5";
 const FILES = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icon.svg"];
 
 self.addEventListener("install", (event) => {
