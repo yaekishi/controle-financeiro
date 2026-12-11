@@ -1,11 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#0b3d2e"/>
-  <g fill="none" stroke="#43d69b" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="92" y="150" width="328" height="232" rx="42"/>
-    <path d="M92 208h300a28 28 0 0 1 28 28v62a28 28 0 0 1-28 28H306"/>
-    <path d="M420 266h-84a34 34 0 0 0 0 68h84"/>
-  </g>
-  <circle cx="356" cy="300" r="17" fill="#43d69b"/>
+  <rect width="512" height="512" fill="#0b3d2e"/>
+  <circle cx="256" cy="256" r="150" fill="none" stroke="#43d69b" stroke-width="26"/>
+  <text x="256" y="318" font-family="Arial, sans-serif" font-size="165" font-weight="700" fill="#f4f7f5" text-anchor="middle">kr</text>
 </svg>
-
-<!-- carteira minimalista v2 -->
