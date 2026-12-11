@@ -17,13 +17,13 @@
     <header>
       <p class="eyebrow">Controle Financeiro</p>
       <h1 id="month-title">Carregando…</h1>
-      <p id="status" class="status">Primeira versão do PWA</p>
+      <p id="status" class="status">Configure a conexão para ver seus dados.</p>
     </header>
 
     <section class="card balance">
       <span>Saldo restante</span>
       <strong id="balance">— kr</strong>
-      <small>Os valores vêm da planilha no Google Sheets.</small>
+      <small>Receita menos variáveis, fixos e poupança.</small>
     </section>
 
     <section class="grid" aria-label="Resumo do mês">
@@ -33,10 +33,17 @@
       <article class="card"><span>Poupança</span><strong id="savings">—</strong></article>
     </section>
 
-    <section class="card">
-      <h2>Conexão</h2>
-      <p>Na próxima etapa, este app vai ler os dados pelo Apps Script que já alimenta a planilha. A URL e a senha ficam salvas só neste aparelho — nunca no GitHub.</p>
-      <button id="settings-button" type="button">Configurar conexão</button>
+    <section class="card" id="settings-card">
+      <h2>Conexão com a planilha</h2>
+      <p>URL e senha ficam salvas só neste aparelho, nunca no GitHub.</p>
+      <label>URL do Apps Script
+        <input id="script-url" type="url" inputmode="url" autocomplete="off" placeholder="https://script.google.com/macros/s/.../exec">
+      </label>
+      <label>Senha do script
+        <input id="script-secret" type="password" autocomplete="off" placeholder="A mesma do atalho do Wallet">
+      </label>
+      <button id="save-button" type="button">Salvar e atualizar</button>
+      <button id="refresh-button" type="button" class="secondary">Atualizar dados</button>
     </section>
   </main>
   <script src="app.js"></script>
